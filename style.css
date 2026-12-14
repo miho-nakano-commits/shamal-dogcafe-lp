@@ -16,7 +16,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; background: #ece7dc; }
 body { font: 16px/1.8 var(--sans); color: var(--ink); }
-.lp { width: min(100%, 767px); margin: 0 auto; background: var(--paper); container-type: inline-size; }
+.lp { width: min(100%, 390px); margin: 0 auto; background: var(--paper); container-type: inline-size; }
 img { display: block; max-width: 100%; }
 h1, h2, h3, p, figure { margin: 0; }
 a { color: inherit; text-underline-offset: .25em; }
@@ -104,7 +104,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   letter-spacing: .035em;
 }
 .comic__frame { max-width: 724px; margin-inline: auto; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
-.comic__frame picture { display: block; }
 .comic__frame img { width: 100%; height: auto; }
 .comic .cta, .work .cta { margin-top: 32px; }
 
@@ -209,7 +208,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .footer { background: #253527; color: #f4ebd9; }
 .footer .wrap { min-height: 81px; display: flex; gap: 12px; justify-content: space-between; align-items: center; font-size: 13px; }
 
-@container (max-width: 767px) {
+@container (max-width: 390px) {
   .wrap { width: calc(100% - 36px); }
   .section { padding-block: 56px; }
   .hero { padding-top: 24px; }
