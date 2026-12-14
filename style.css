@@ -104,7 +104,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   letter-spacing: .035em;
 }
 .comic__frame { max-width: 724px; margin-inline: auto; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
-.comic__frame > img { width: 100%; height: auto; }
+.comic__frame picture { display: block; }
+.comic__frame img { width: 100%; height: auto; }
 .comic .cta, .work .cta { margin-top: 32px; }
 
 .features { background: #f1ebdf; }
