@@ -40,6 +40,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .hero__inner { display: grid; grid-template-columns: 1.02fr 1fr; grid-template-areas: "copy photo" "actions photo"; gap: 26px 6.5%; align-items: center; }
 .hero__copy { grid-area: copy; align-self: end; }
 .hero__eyebrow { display: inline-block; padding-bottom: 7px; border-bottom: 1px solid #a2a58c; color: var(--deep); font-size: clamp(12px, 1.4vw, 15px); font-weight: 700; line-height: 1.45; }
+.hero__eyebrow span, .hero__intro span { display: inline-block; }
 .hero h1 { margin: 17px 0 13px; font: 750 clamp(37px, 5.1vw, 75px)/1.29 var(--serif); letter-spacing: -.06em; }
 .hero h1 span, .hero h1 strong { display: block; white-space: nowrap; }
 .hero h1 strong { color: var(--green); }
