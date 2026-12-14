@@ -61,8 +61,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .photo figcaption { position: absolute; right: 8px; bottom: 8px; padding: 2px 8px; border-radius: 4px; background: #fffaf0ed; color: var(--ink); font-size: 11px; line-height: 1.5; }
 .section-heading { margin-bottom: clamp(26px, 4vw, 49px); }
 .section-heading__en { display: block; margin-bottom: 9px; color: var(--olive); font-size: 12px; font-weight: 750; letter-spacing: .19em; }
-.section-heading h2 { font: 750 clamp(28px, 4.2vw, 53px)/1.35 var(--serif); letter-spacing: -.04em; overflow-wrap: anywhere; }
-.section-heading h2 span { color: var(--green); }
+.section-heading h2 { font: 750 clamp(28px, 4.2vw, 53px)/1.35 var(--serif); letter-spacing: -.04em; overflow-wrap: anywhere; text-wrap: balance; }
+.section-heading h2 span { color: var(--green); white-space: nowrap; }
 .section-heading p { margin-top: 12px; color: var(--muted); }
 
 .needs { background: #e8ecdf; text-align: center; }
@@ -86,7 +86,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .feature-row .photo { aspect-ratio: 3 / 2; border-radius: 24px 6px; }
 .feature-row--story { padding: clamp(18px, 3.4vw, 42px); border: 1px solid #deccaa; border-radius: 6px 36px; background: #efe3cb; }
 .item-number { color: var(--olive); font: 700 18px/1 var(--serif); letter-spacing: .12em; }
-.feature-row h3, .work-card h3 { margin: 8px 0 13px; font: 750 clamp(22px, 3vw, 36px)/1.38 var(--serif); letter-spacing: -.04em; overflow-wrap: anywhere; }
+.feature-row h3, .work-card h3 { margin: 8px 0 13px; font: 750 clamp(22px, 3vw, 36px)/1.38 var(--serif); letter-spacing: -.04em; overflow-wrap: anywhere; text-wrap: balance; }
 .feature-row p + p { margin-top: 9px; }
 .feature-row p:not(.fine-print), .work-card p { color: var(--muted); }
 .feature-row .attribution { padding-top: 8px; font-size: 14px; font-weight: 700; }
@@ -131,6 +131,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .contact .section-heading__en { color: #e0d2ac; }
 .contact__inner > .icon { margin: 0 auto 12px; filter: brightness(0) invert(1); }
 .contact__inner > p { text-wrap: balance; }
+.contact__inner > p > span { display: inline-block; }
 .contact__inner > p + p { margin-top: 10px; }
 .contact .cta { margin-top: 23px; background: #f3dfb3; color: #31281b; box-shadow: 0 5px 0 #a38a59; }
 .contact .cta:hover { background: #fff0cf; }
