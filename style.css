@@ -60,9 +60,9 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 
 .needs { background: #e8ecdf; text-align: center; }
 .needs__list { display: grid; gap: 20px; width: min(100%, 744px); padding: 0; margin: 0 auto; list-style: none; }
-.needs__list li { position: relative; padding: 16px; border: 1px solid #d2d9c7; border-radius: 15px; background: var(--paper); font-size: clamp(15px, 2.1cqw, 23px); font-weight: 650; }
+.needs__list li { position: relative; padding: 16px; border: 1px solid #d2d9c7; border-radius: 15px; background: var(--paper); font-size: clamp(15px, 2.1cqw, 23px); font-weight: 400; letter-spacing: .02em; }
 .needs__list li::after { position: absolute; content: ""; bottom: -7px; left: 30px; width: 13px; height: 13px; border-right: 1px solid #d2d9c7; border-bottom: 1px solid #d2d9c7; background: var(--paper); transform: rotate(45deg); }
-.needs__list strong { color: var(--green); background: linear-gradient(transparent 62%, #e6d7ac 62% 92%, transparent 92%); }
+.needs__list strong { font-weight: inherit; color: var(--green); background: linear-gradient(transparent 62%, #e6d7ac 62% 92%, transparent 92%); }
 .comic { text-align: center; background: var(--paper); }
 .comic__frame { max-width: 724px; margin-inline: auto; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
 .comic__frame > img { width: 100%; height: auto; }
