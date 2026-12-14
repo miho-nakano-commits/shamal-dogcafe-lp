@@ -63,8 +63,46 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .needs__list li { position: relative; padding: 16px; border: 1px solid #d2d9c7; border-radius: 15px; background: var(--paper); font-size: clamp(15px, 2.1cqw, 23px); font-weight: 400; letter-spacing: .02em; }
 .needs__list li::after { position: absolute; content: ""; bottom: -7px; left: 30px; width: 13px; height: 13px; border-right: 1px solid #d2d9c7; border-bottom: 1px solid #d2d9c7; background: var(--paper); transform: rotate(45deg); }
 .needs__list strong { font-weight: inherit; color: var(--green); background: linear-gradient(transparent 62%, #e6d7ac 62% 92%, transparent 92%); }
-.comic { text-align: center; background: var(--paper); }
-.comic__note { max-width: 42em; margin: 0 auto 14px; color: var(--muted); font-size: 13px; text-align: start; }
+.comic {
+  text-align: center;
+  background:
+    radial-gradient(circle at 100% 8px, #f7e6e6 0 clamp(44px, 12cqw, 105px), transparent calc(clamp(44px, 12cqw, 105px) + 1px)),
+    radial-gradient(circle at 5px 86px, #e7ede3 0 clamp(30px, 8cqw, 67px), transparent calc(clamp(30px, 8cqw, 67px) + 1px)),
+    var(--paper);
+}
+.comic__heading { position: relative; margin: 0 auto clamp(26px, 5cqw, 42px); }
+.comic__heading::before, .comic__heading::after {
+  position: absolute;
+  top: 55%;
+  width: 2px;
+  height: clamp(19px, 5cqw, 29px);
+  border-radius: 2px;
+  background: #56867a;
+  content: "";
+}
+.comic__heading::before { left: 4%; transform: rotate(-34deg); }
+.comic__heading::after { right: 4%; transform: rotate(34deg); }
+.comic__label {
+  display: inline-flex;
+  align-items: center;
+  gap: .9em;
+  margin-bottom: 12px;
+  color: #a34560;
+  font-size: clamp(12px, 2.1cqw, 16px);
+  font-weight: 700;
+  letter-spacing: .23em;
+}
+.comic__label::before, .comic__label::after { width: 1.75em; height: 1px; background: currentColor; content: ""; }
+.comic__heading h2 { color: #376a62; font: 650 clamp(22px, 4.2cqw, 34px)/1.3 var(--heading); }
+.comic__heading h2 span {
+  display: table;
+  margin: .15em auto 0;
+  padding-inline: .14em;
+  color: var(--ink);
+  background: linear-gradient(90deg, #f3d8df, #d7e8dd) center 96% / 100% .24em no-repeat;
+  font-size: 1.7em;
+  letter-spacing: .035em;
+}
 .comic__frame { max-width: 724px; margin-inline: auto; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
 .comic__frame > img { width: 100%; height: auto; }
 .comic .cta, .work .cta { margin-top: 32px; }
