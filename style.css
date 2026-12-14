@@ -198,9 +198,9 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .contact .section-heading { margin-bottom: 17px; }
 .contact .section-heading__en { color: #e0d2ac; }
 .contact__inner > .icon { margin: 0 auto 12px; filter: brightness(0) invert(1); }
-.contact__inner > p { text-wrap: balance; }
-.contact__inner > p > span { display: inline-block; }
-.contact__inner > p + p { margin-top: 10px; }
+.contact .section-heading h2 { font-size: clamp(15px, 4.7cqw, 19px); line-height: 1.8; letter-spacing: -.025em; }
+.contact .section-heading h2 .contact__lead { color: inherit; font-size: max(14px, .86em); font-weight: 500; }
+.contact .section-heading h2 strong { font-weight: 750; }
 .contact .cta { margin-top: 23px; background: #f3dfb3; color: #31281b; box-shadow: 0 5px 0 #a38a59; }
 .contact .cta:hover { background: #fff0cf; }
 .contact .cta:focus-visible { outline-color: white; }
