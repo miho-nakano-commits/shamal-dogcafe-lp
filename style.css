@@ -44,6 +44,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   font-weight: 700;
   text-decoration: none;
   transition: background .15s, transform .15s;
+  animation: cta-pulse 2s ease-in-out infinite;
 }
 .cta span {
   display: grid;
@@ -56,6 +57,10 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   line-height: 1;
 }
 .cta:hover { background: var(--deep); transform: translateY(-2px); }
+@keyframes cta-pulse {
+  0%, 100% { scale: 1; }
+  50% { scale: .94; }
+}
 
 .hero {
   overflow: clip;
@@ -338,5 +343,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .cta { transition: none; }
+  .cta { animation: none; transition: none; }
+  .cta:hover { transform: none; }
 }
