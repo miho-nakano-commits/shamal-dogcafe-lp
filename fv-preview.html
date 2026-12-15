@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>シャマル｜ファーストビュー デザイン比較</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=editorial-refresh">
+  <link rel="stylesheet" href="fv-variants.css?v=1">
+  <link rel="stylesheet" href="fv-preview.css?v=1">
+  <script src="fv-preview.js?v=1" defer></script>
+</head>
+<body class="preview-page">
+  <main class="preview-shell">
+    <header class="preview-header">
+      <a class="preview-original" href="./">公開中のLPを見る <span aria-hidden="true">↗</span></a>
+      <h1>ファーストビューのデザイン比較</h1>
+      <p>同じ写真と文章で、手書き文字と見せ方の違いを比べられます。</p>
+      <fieldset class="preview-width">
+        <legend>表示幅</legend>
+        <label><input type="radio" name="preview-width" value="phone" checked> スマートフォン <span>390px</span></label>
+        <label><input type="radio" name="preview-width" value="desktop"> PC <span>768px</span></label>
+      </fieldset>
+      <nav class="preview-navigation" aria-label="プレビューの各案へ">
+        <a href="#proposal-a">A</a><a href="#proposal-b">B</a><a href="#proposal-c">C</a>
+      </nav>
+    </header>
+
+    <p class="preview-status" role="status">プレビューを読み込んでいます。</p>
+
+    <div class="preview-grid">
+      <section class="preview-proposal" id="proposal-a" aria-labelledby="proposal-a-title">
+        <header class="preview-proposal__heading">
+          <h2 id="proposal-a-title">A｜やさしい手書き</h2>
+          <p>おすすめ · 鉛筆のような線とセージグリーン</p>
+        </header>
+        <div class="preview-sample" data-variant="a"></div>
+      </section>
+      <section class="preview-proposal" id="proposal-b" aria-labelledby="proposal-b-title">
+        <header class="preview-proposal__heading">
+          <h2 id="proposal-b-title">B｜明るいアクセント</h2>
+          <p>アプリコットのマーカーと丸いラベル</p>
+        </header>
+        <div class="preview-sample" data-variant="b"></div>
+      </section>
+      <section class="preview-proposal" id="proposal-c" aria-labelledby="proposal-c-title">
+        <header class="preview-proposal__heading">
+          <h2 id="proposal-c-title">C｜すっきりした手書き</h2>
+          <p>細い線と淡いブルーグリーン</p>
+        </header>
+        <div class="preview-sample" data-variant="c"></div>
+      </section>
+    </div>
+    <noscript><p>比較プレビューを表示するには、JavaScriptを有効にしてください。</p></noscript>
+  </main>
+</body>
+</html>
