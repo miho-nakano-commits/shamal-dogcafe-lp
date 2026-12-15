@@ -129,10 +129,8 @@
 .hero[data-fv-variant="c"] .hero__highlights li { border-radius: 8px 18px; }
 .hero[data-fv-variant="c"] .hero__highlights li:not(.hero__wage) { background: transparent; }
 .hero[data-fv-variant] .hero__actions .cta {
-  min-height: 54px;
   padding-inline-start: clamp(14px, 5cqw, 25px);
   background: var(--fv-button);
-  font-size: clamp(14px, 2.2cqw, 17px);
   font-weight: 700;
   letter-spacing: .035em;
 }
