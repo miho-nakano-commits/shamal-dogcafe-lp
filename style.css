@@ -346,7 +346,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   transform: rotate(2deg);
 }
 .work-card:nth-child(even) .photo { transform: rotate(-2deg); }
-.planned { display: inline-block; margin-inline-start: 6px; padding: 1px 6px; border: 1px solid #adc6b8; border-radius: 99px; color: var(--deep); font-size: 11px; white-space: nowrap; }
 
 .mission { background: #f5ede2; }
 .mission__photo { aspect-ratio: 1.65; border-radius: 52px 13px 52px 13px; }
