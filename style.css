@@ -95,6 +95,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 }
 .hero h1 strong span { white-space: nowrap; }
 .hero__intro { color: var(--muted); font-size: clamp(14px, 2.1cqw, 16px); font-weight: 600; line-height: 1.65; }
+.hero__intro span { display: inline-block; }
 .hero__service { margin-top: 10px; color: var(--deep); font-size: 12px; font-weight: 650; }
 .cafe-status {
   display: inline-block;
@@ -365,6 +366,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .contact .section-heading { margin-bottom: 15px; }
 .contact .section-heading__en { color: #f4dfc4; }
 .contact .section-heading h2 { font-size: clamp(22px, 4.7cqw, 34px); line-height: 1.45; text-wrap: balance; }
+.contact .section-heading h2 span { color: inherit; }
 .contact__inner > p { font-size: 14px; text-wrap: balance; }
 .contact__inner > .cafe-status { font-size: 12px; }
 .contact .cta { margin-top: 23px; background: var(--peach); color: #4e3025; box-shadow: 0 8px 18px #0e352834; }
