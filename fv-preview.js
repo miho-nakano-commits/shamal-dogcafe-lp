@@ -13,9 +13,19 @@ async function showPreviews() {
     const variant = sample.dataset.variant;
     const hero = source.cloneNode(true);
     const headline = hero.querySelector('h1');
+    const accent = headline.querySelector('strong');
+    const [word, particle] = accent.textContent.split(/(?=と、$)/u);
+
     hero.dataset.fvVariant = variant;
     headline.id = `preview-title-${variant}`;
     hero.setAttribute('aria-labelledby', headline.id);
+    const wordSpan = document.createElement('span');
+    wordSpan.className = 'fv-title__word';
+    wordSpan.textContent = word;
+    const particleSpan = document.createElement('span');
+    particleSpan.className = 'fv-title__particle';
+    particleSpan.textContent = particle || '';
+    accent.replaceChildren(wordSpan, particleSpan);
 
     const service = hero.querySelector('.hero__service');
     const split = service.textContent.lastIndexOf(' ');

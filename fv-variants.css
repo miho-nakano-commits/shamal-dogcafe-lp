@@ -29,6 +29,7 @@
   --fv-wage-line: #ead6c4;
   --fv-button: #246255;
   --fv-button-hover: #184c41;
+  --fv-size: clamp(20px, 7cqw, 51px);
   color: var(--fv-ink);
 }
 .hero[data-fv-variant="b"] {
@@ -57,17 +58,47 @@
   --fv-button: #22545a;
   --fv-button-hover: #183f45;
 }
+.hero[data-fv-variant] .hero__eyebrow {
+  padding-inline-start: .64em;
+  border-inline-start: 2px solid var(--fv-marker);
+  color: var(--fv-ink);
+  font-weight: 600;
+}
 .hero[data-fv-variant] h1 {
-  font-family: var(--fv-font), var(--heading);
-  font-weight: var(--fv-weight);
+  margin-block: clamp(10px, 2.7cqw, 21px) clamp(10px, 2.2cqw, 17px);
+  font: var(--fv-weight) var(--fv-size)/1.26 var(--fv-font), var(--heading);
+  letter-spacing: -.04em;
 }
-.hero[data-fv-variant] h1 > strong {
-  color: var(--fv-tone);
-  font-weight: inherit;
-  background: linear-gradient(transparent 78%, var(--fv-marker) 78% 94%, transparent 94%);
+.hero[data-fv-variant] h1 > span:first-child { font-size: .83em; letter-spacing: .02em; }
+.hero[data-fv-variant] h1 > span:last-child { margin-top: .1em; font-size: .85em; }
+.hero[data-fv-variant] h1 > strong { color: var(--fv-tone); font-size: 1.15em; line-height: 1.33; }
+.hero[data-fv-variant] h1 .fv-title__word,
+.hero[data-fv-variant] h1 .fv-title__particle { position: relative; display: inline-block; }
+.hero[data-fv-variant] h1 .fv-title__word { isolation: isolate; padding-inline: .015em; }
+.hero[data-fv-variant] h1 .fv-title__word::after {
+  position: absolute;
+  right: .015em;
+  bottom: .11em;
+  left: .01em;
+  z-index: -1;
+  height: .17em;
+  border-radius: 75% 43% 65% 36%;
+  background: var(--fv-marker);
+  transform: rotate(-2deg);
+  content: "";
 }
+.hero[data-fv-variant] h1 .fv-title__particle { margin-inline-start: .06em; color: var(--fv-ink); font-size: .62em; }
+.hero[data-fv-variant="b"] h1 .fv-title__word::after { bottom: .16em; height: .29em; border-radius: 35% 50% 26% 45%; }
 .hero[data-fv-variant="b"] h1 > strong { -webkit-text-stroke: .22px currentColor; }
 .hero[data-fv-variant="c"] h1 > strong { -webkit-text-stroke: .28px currentColor; }
+.hero[data-fv-variant="c"] h1 .fv-title__word::after {
+  right: 0;
+  bottom: .075em;
+  height: .13em;
+  border: solid var(--fv-marker);
+  border-width: .045em 0 .025em;
+  background: none;
+}
 .hero[data-fv-variant] .hero__intro { color: var(--fv-ink); font-size: clamp(12px, 2.25cqw, 16px); font-weight: 500; line-height: 1.66; }
 .hero[data-fv-variant="b"] .hero__intro { padding-inline-start: .6em; border-inline-start: 2px solid var(--fv-marker); }
 .hero[data-fv-variant] .hero__service {
