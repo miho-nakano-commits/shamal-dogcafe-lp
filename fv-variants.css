@@ -78,7 +78,6 @@
 .hero[data-fv-variant="b"] .hero__intro { padding-inline-start: .6em; border-inline-start: 2px solid var(--fv-marker); }
 .hero[data-fv-variant] .hero__service {
   display: block;
-  margin-top: clamp(9px, 2cqw, 15px);
   color: var(--fv-ink);
   font-size: clamp(10px, 1.6cqw, 12px);
   line-height: 1.45;

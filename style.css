@@ -97,7 +97,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-top: clamp(10px, 2cqw, 15px);
+  margin-top: clamp(22px, 4cqw, 28px);
   color: var(--deep);
   font-size: clamp(10px, 1.65cqw, 13px);
   line-height: 1.5;
