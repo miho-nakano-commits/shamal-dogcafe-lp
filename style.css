@@ -1,16 +1,3 @@
-@font-face {
-  font-family: "Shamal Klee";
-  src: url("fonts/klee-one-headings.woff2") format("woff2");
-  font-weight: 600;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Shamal Caveat";
-  src: url("fonts/caveat-photo.woff2") format("woff2");
-  font-weight: 600;
-  font-display: swap;
-}
-
 :root {
   color-scheme: light;
   --ink: #233632;
@@ -76,50 +63,30 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 }
 
 .hero {
-  --paper: #fffefa;
-  --sky: #e6f0f4;
-  --display: "Shamal Klee", var(--heading);
-  line-height: 1.9;
-  position: relative;
-  isolation: isolate;
   overflow: clip;
-  padding-block: clamp(31px, 6.8cqw, 52px) clamp(47px, 8cqw, 64px);
+  padding-block: clamp(28px, 6.2cqw, 48px) clamp(38px, 6.5cqw, 50px);
   background:
-    radial-gradient(ellipse at 104% 28%, #d4e8ef 0, transparent 47%),
-    radial-gradient(ellipse at -9% 74%, #fffefa 0, #fffefa 12%, transparent 12.5%),
-    linear-gradient(151deg, #f2f7fa 3%, var(--sky) 58%, #ebf4ee 100%);
-}
-.hero::after {
-  position: absolute;
-  bottom: -38px;
-  left: -6%;
-  z-index: -1;
-  width: 114%;
-  height: 63px;
-  border-radius: 46% 58% 0 0 / 44% 66% 0 0;
-  background: var(--paper);
-  transform: rotate(-1.5deg);
-  content: "";
+    radial-gradient(ellipse clamp(62px, 18cqw, 138px) clamp(24px, 6cqw, 46px) at 0 -18px, #e5f0e9 80%, #eef5ef 91%, transparent 100%),
+    radial-gradient(ellipse at 103% 23%, #f8eadd 0, #f8eadd 23%, transparent 23.25%),
+    var(--paper);
 }
 .hero__inner {
   display: grid;
   grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr);
   grid-template-areas: "copy photo" "actions actions";
   align-items: center;
-  gap: clamp(24px, 5.4cqw, 42px) clamp(8px, 2.5cqw, 19px);
+  gap: clamp(25px, 5cqw, 38px) clamp(5px, 2.1cqw, 16px);
 }
 .hero__copy { grid-area: copy; position: relative; z-index: 1; }
 .hero__eyebrow {
   position: relative;
-  top: -3px;
+  top: -7px;
   width: fit-content;
   max-width: 100%;
   padding: .32em .78em;
-  border: 1px solid #a8cbb9;
-  border-radius: 5px 9px 5px 8px;
-  background: #e1f1e6;
-  box-shadow: 2px 3px 0 #afcabb2b;
-  transform: rotate(-2deg);
+  border: 1px solid #cee3d8;
+  border-radius: 999px;
+  background: var(--mint);
   color: var(--deep);
   font-size: clamp(11px, 1.85cqw, 14px);
   font-weight: 650;
@@ -128,35 +95,21 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .hero__intro span { display: inline-block; }
 .hero h1 {
   margin: clamp(12px, 2.2cqw, 17px) 0 clamp(10px, 1.8cqw, 14px);
-  font: 600 clamp(17px, 5.15cqw, 40px)/1.32 var(--display);
+  font: 700 clamp(17px, 5.3cqw, 40px)/1.31 var(--heading);
   letter-spacing: -.045em;
 }
 .hero h1 span, .hero h1 strong { display: block; white-space: nowrap; }
 .hero h1 strong { margin-top: .15em; font-weight: inherit; color: var(--ink); }
 .hero__cafe-line { margin-bottom: .12em; line-height: 1.2; }
 .hero__cafe-line em {
-  position: relative;
-  isolation: isolate;
   display: inline-block;
   padding-inline: .02em;
   border-radius: 0 0 .16em .09em;
-
+  background: linear-gradient(transparent 78%, var(--hero-cafe-marker, #d5e9dc) 78% 96%, transparent 96%);
   color: var(--hero-cafe-color, var(--green));
   font-size: 1.25em;
   font-style: normal;
-  font-weight: 600;
-}
-.hero__cafe-line em::after {
-  position: absolute;
-  z-index: -1;
-  right: -.03em;
-  bottom: .02em;
-  left: -.04em;
-  height: .17em;
-  border-radius: .16em .58em .12em .24em;
-  background: var(--hero-cafe-marker, #bedfcd);
-  transform: rotate(-2deg);
-  content: "";
+  font-weight: 800;
 }
 .hero__cafe-line small { margin-inline-start: .11em; font-size: .76em; }
 .hero__intro { color: var(--muted); font-size: clamp(12px, 2.35cqw, 16px); font-weight: 600; line-height: 1.65; }
@@ -164,64 +117,30 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-top: clamp(17px, 3.8cqw, 29px);
+  margin-top: clamp(26px, 4.7cqw, 36px);
   color: var(--deep);
   font-size: clamp(10px, 1.8cqw, 14px);
   font-weight: 650;
   line-height: 1.5;
 }
 .hero__service::before { width: 11px; height: 1px; flex: 0 0 11px; background: #648a79; content: ""; }
-.hero__visual {
+.hero > .wrap > .photo {
+  --hero-shape: 45% 55% 48% 52% / 41% 39% 61% 59%;
   grid-area: photo;
-  position: relative;
   isolation: isolate;
-  margin: 2px 7px 13px 0;
-}
-.hero__visual::before {
-  position: absolute;
-  inset: 4% -6% -4% 9%;
-  z-index: -1;
-  border-radius: 29% 10% 13% 26%;
-  background: #c6e1d7;
-  transform: rotate(5deg);
-  content: "";
-}
-.hero__portrait {
+  overflow: visible;
+  margin: 0 -4px 0 0;
   aspect-ratio: .84;
-  border: clamp(3px, .7cqw, 6px) solid white;
-  border-radius: 27% 5% 10% 12% / 20% 4% 8% 11%;
-  box-shadow: 0 8px 22px #25483d22;
-  transform: rotate(-2deg);
+  border-radius: var(--hero-shape);
+  background: #dae7e1;
 }
-.hero__portrait img { position: absolute; inset: 0; object-position: center 43%; }
-.hero__visual .hero__snapshot {
-  position: absolute;
-  right: -7%;
-  bottom: -7%;
-  z-index: 1;
-  width: 44%;
-  aspect-ratio: 1.26;
-  border: clamp(3px, .65cqw, 6px) solid #fff;
-  border-bottom-width: clamp(5px, 1cqw, 9px);
-  border-radius: 4px;
-  box-shadow: 0 7px 15px #25483d35;
-  transform: rotate(9deg);
-}
-.hero__snapshot img { position: absolute; inset: 0; }
-.hero__photo-script {
-  position: absolute;
-  bottom: 5%;
-  left: -3%;
-  z-index: 2;
-  color: #28594d;
-  font: 600 clamp(20px, 5.4cqw, 44px)/1 "Shamal Caveat", cursive;
-  white-space: nowrap;
-  text-shadow: 1px 1px #fff, -1px -1px #fff, 1px -1px #fff, -1px 1px #fff;
-  transform: rotate(-9deg);
-  pointer-events: none;
-}
+.hero > .wrap > .photo::before,
+.hero > .wrap > .photo::after { position: absolute; z-index: -1; border-radius: var(--hero-shape); content: ""; }
+.hero > .wrap > .photo::before { inset: 3% -6% -4% 5%; background: #d5ebe3; transform: rotate(-8deg); }
+.hero > .wrap > .photo::after { inset: -3% 6% 2% -5%; border: 1px solid #a2beb0; transform: rotate(10deg); }
+.hero > .wrap > .photo img { position: absolute; inset: 0; border-radius: inherit; object-position: 51% 46%; }
 .hero__actions { grid-area: actions; text-align: center; }
-.hero__actions .cta { margin-top: clamp(14px, 2.7cqw, 20px); box-shadow: 0 5px 0 #164b4060, 0 12px 24px #17494018; }
+.hero__actions .cta { margin-top: clamp(14px, 2.7cqw, 20px); }
 .hero__highlights {
   display: grid;
   grid-template-columns: 1fr 1.4fr 1fr;
@@ -239,16 +158,15 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   min-height: clamp(79px, 13cqw, 100px);
   padding: 8px 4px;
   border: 1px solid #d9e8df;
-  border-radius: 12px 16px 12px 17px;
-  background: #fffefbe6;
-  box-shadow: 0 3px 0 #b4cfc329;
+  border-radius: 18px 18px 22px 22px;
+  background: #edf5ef;
   color: var(--deep);
   font-size: clamp(12px, 1.95cqw, 14px);
   font-weight: 650;
   line-height: 1.4;
 }
-.hero__highlights .hero__wage { border-color: #dfd4ae; background: #fbf3d5; color: #793f2a; }
-.hero__highlights .icon { width: clamp(26px, 4.5cqw, 34px); height: auto; padding: 4px; border: 1px solid #cfdfd3; border-radius: 50%; background: #fffefa; }
+.hero__highlights .hero__wage { border-color: #ead4c3; background: #fbede2; color: #793f2a; }
+.hero__highlights .icon { width: clamp(21px, 3.55cqw, 27px); height: auto; }
 .hero__wage strong span { font-family: var(--heading); font-size: 1.65em; line-height: .95; }
 .hero__wage-time { padding: 3px 5px 0; border-top: 1px solid #d9bcaa; color: var(--deep); font-size: clamp(11px, 1.65cqw, 13px); font-weight: 700; white-space: nowrap; }
 
@@ -494,8 +412,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 @container (max-width: 480px) {
   .hero__inner { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
   .hero h1 { font-size: clamp(17px, 5.05cqw, 24px); }
-  .hero__visual { margin-inline-end: 4px; }
-  .hero__visual .hero__snapshot { right: -6%; }
+  .hero > .wrap > .photo { margin-inline-end: -9px; }
 }
 @container (max-width: 355px) {
   .hero h1 { font-size: clamp(16px, 5.15cqw, 18px); }
