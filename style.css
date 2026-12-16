@@ -117,12 +117,12 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-top: clamp(42px, 7.88cqw, 54px);
+  margin-top: clamp(26px, 4.7cqw, 36px);
   color: var(--deep);
-  font-size: clamp(10px, 1.65cqw, 13px);
+  font-size: clamp(10px, 1.8cqw, 14px);
+  font-weight: 650;
   line-height: 1.5;
 }
-.hero__status { margin: 5px 0 0 17px; color: var(--deep); font-size: clamp(10px, 1.65cqw, 13px); font-weight: 650; line-height: 1.45; }
 .hero__service::before { width: 11px; height: 1px; flex: 0 0 11px; background: #648a79; content: ""; }
 .hero > .wrap > .photo {
   --hero-shape: 45% 55% 48% 52% / 41% 39% 61% 59%;
