@@ -91,7 +91,19 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   letter-spacing: -.045em;
 }
 .hero h1 span, .hero h1 strong { display: block; white-space: nowrap; }
-.hero h1 strong { margin-top: .15em; font-weight: inherit; color: var(--green); }
+.hero h1 strong { margin-top: .15em; font-weight: inherit; color: var(--ink); }
+.hero__cafe-line { margin-bottom: .12em; line-height: 1.2; }
+.hero__cafe-line em {
+  display: inline-block;
+  padding-inline: .02em;
+  border-radius: 0 0 .16em .09em;
+  background: linear-gradient(transparent 78%, var(--hero-cafe-marker, #d5e9dc) 78% 96%, transparent 96%);
+  color: var(--hero-cafe-color, var(--green));
+  font-size: 1.25em;
+  font-style: normal;
+  font-weight: 800;
+}
+.hero__cafe-line small { margin-inline-start: .11em; font-size: .76em; }
 .hero__intro { color: var(--muted); font-size: clamp(12px, 2.35cqw, 16px); font-weight: 600; line-height: 1.65; }
 .hero__service {
   display: flex;

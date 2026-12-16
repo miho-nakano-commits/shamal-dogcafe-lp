@@ -68,9 +68,9 @@
   font-weight: var(--fv-weight);
 }
 .hero[data-fv-variant] h1 > strong { color: var(--fv-tone); }
-.hero[data-fv-variant] h1 > strong > span:first-child {
-  width: fit-content;
-  background: linear-gradient(transparent 78%, var(--fv-marker) 78% 94%, transparent 94%);
+.hero[data-fv-variant] .hero__cafe-line {
+  --hero-cafe-color: var(--fv-tone);
+  --hero-cafe-marker: var(--fv-marker);
 }
 .hero[data-fv-variant="b"] h1 > strong { -webkit-text-stroke: .22px currentColor; }
 .hero[data-fv-variant="c"] h1 > strong { -webkit-text-stroke: .28px currentColor; }
