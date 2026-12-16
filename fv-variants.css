@@ -58,8 +58,8 @@
   --fv-button-hover: #183f45;
 }
 .hero[data-fv-variant] .hero__eyebrow {
-  padding-inline-start: .64em;
-  border-inline-start: 2px solid var(--fv-marker);
+  border-color: var(--fv-card-line);
+  background: var(--fv-card);
   color: var(--fv-ink);
   font-weight: 600;
 }
