@@ -87,11 +87,13 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .hero__eyebrow span, .hero__intro span { display: inline-block; }
 .hero h1 {
   margin: clamp(12px, 2.2cqw, 17px) 0 clamp(10px, 1.8cqw, 14px);
-  font: 700 clamp(22px, 7.2cqw, 54px)/1.31 var(--heading);
+  font: 700 clamp(17px, 5.3cqw, 40px)/1.31 var(--heading);
   letter-spacing: -.045em;
 }
 .hero h1 span, .hero h1 strong { display: block; white-space: nowrap; }
-.hero h1 strong { font-weight: inherit; color: var(--green); }
+.hero h1 > span { white-space: normal; }
+.hero h1 > span > span { display: inline-block; }
+.hero h1 strong { margin-top: .15em; font-weight: inherit; color: var(--green); }
 .hero__intro { color: var(--muted); font-size: clamp(12px, 2.35cqw, 16px); font-weight: 600; line-height: 1.65; }
 .hero__service {
   display: flex;
@@ -102,6 +104,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
   font-size: clamp(10px, 1.65cqw, 13px);
   line-height: 1.5;
 }
+.hero__status { margin: 5px 0 0 17px; color: var(--deep); font-size: clamp(10px, 1.65cqw, 13px); font-weight: 650; line-height: 1.45; }
 .hero__service::before { width: 11px; height: 1px; flex: 0 0 11px; background: #648a79; content: ""; }
 .hero > .wrap > .photo {
   --hero-shape: 45% 55% 48% 52% / 41% 39% 61% 59%;
@@ -403,11 +406,12 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 }
 @container (max-width: 480px) {
   .hero__inner { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
-  .hero h1 { font-size: clamp(22px, 6.95cqw, 33px); }
+  .hero h1 { font-size: clamp(17px, 5.05cqw, 24px); }
   .hero > .wrap > .photo { margin-inline-end: -9px; }
 }
 @container (max-width: 355px) {
-  .hero h1 { font-size: clamp(19px, 6.65cqw, 24px); }
+  .hero h1 { font-size: clamp(16px, 5.15cqw, 18px); }
+  .hero__intro { font-size: 11px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
