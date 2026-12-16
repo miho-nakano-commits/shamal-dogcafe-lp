@@ -168,6 +168,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .hero__highlights .hero__wage { border-color: #ead4c3; background: #fbede2; color: #793f2a; }
 .hero__highlights .icon { width: clamp(21px, 3.55cqw, 27px); height: auto; }
 .hero__wage strong span { font-family: var(--heading); font-size: 1.65em; line-height: .95; }
+.hero__wage-time { padding: 3px 5px 0; border-top: 1px solid #d9bcaa; color: var(--deep); font-size: clamp(11px, 1.65cqw, 13px); font-weight: 700; white-space: nowrap; }
 
 .cafe-status {
   display: inline-block;
