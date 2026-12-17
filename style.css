@@ -170,18 +170,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #986427; outline-off
 .hero__wage strong span { font-family: var(--heading); font-size: 1.65em; line-height: .95; }
 .hero__wage-time { padding: 3px 5px 0; border-top: 1px solid #d9bcaa; color: var(--deep); font-size: clamp(11px, 1.65cqw, 13px); font-weight: 700; white-space: nowrap; }
 
-.image-caption {
-  position: absolute;
-  left: 17px;
-  bottom: 12px;
-  padding: 2px 7px;
-  border-radius: 5px;
-  background: #fffdf8ee;
-  color: var(--deep);
-  font-size: 11px;
-  line-height: 1.4;
-}
-
 .photo { position: relative; overflow: hidden; min-width: 0; background: #dbe8df; }
 .photo img { width: 100%; height: 100%; object-fit: cover; }
 .section-heading { margin-bottom: clamp(26px, 4cqw, 49px); }
